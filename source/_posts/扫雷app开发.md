@@ -2,6 +2,7 @@
 title: 扫雷app开发
 date: 2025-09-20 21:05:25
 categories: [赚钱,创业]
+description: 使用 Flutter 开发扫雷小游戏并接入 Google AdMob 广告、打包 AAB、完成 Google Play Console 14 人封闭测试及配置 Google Play Games SHA1 签名的完整流程。
 ---
 
 # 前言
@@ -35,5 +36,5 @@ categories: [赚钱,创业]
 ## 其他注意事项
 #### 添加Google Play Games成就注意事项
 当你添加Google Play Games成就时，需要填你app签名使用的SHA1。但是你需要注意你有没有启用这个设置
-{% asset_img google_play_sign.png %}
+{% asset_img google_play_sign.png "Google Play Console 应用签名与 SHA1 证书指纹设置界面" %}
 如果你启用了Google Play签名，你需要使用Google Play的SHA1签名，而不是你打包使用的keystore的SHA1。
