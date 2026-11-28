@@ -8,7 +8,8 @@
     "clean": "hexo clean",
     "deploy": "hexo deploy",
     "start": "npm run clean && npm run build && npm run server",
-    "draft": "npm run clean && npm run build:draft && npm run server:draft",
+    "watch:draft": "hexo generate --watch --draft",
+    "draft": "npm run clean && start npm run watch:draft && npm run server:draft",
     "server": "hexo server",
     "server:draft": "hexo server --draft"
   },
